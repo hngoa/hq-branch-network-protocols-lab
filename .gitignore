@@ -1,0 +1,12 @@
+# Reports & personal documents kept locally
+*.doc
+*.docx
+*.pdf
+*.pptx
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+~$*
